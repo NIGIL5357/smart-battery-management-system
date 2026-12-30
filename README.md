@@ -16,6 +16,11 @@ A smart battery monitoring system that measures battery **voltage, current and t
 Observed prototype readings in demo videos: approx. **V 3.12–3.72 V, I 0.14–0.16 A, T 18.4 °C**.
 
 ## Demo Videos
+
+<video src="https://raw.githubusercontent.com/NIGIL5357/smart-battery-management-system/main/prototype-demo-1-web.mp4" controls width="640"></video>
+
+<video src="https://raw.githubusercontent.com/NIGIL5357/smart-battery-management-system/main/prototype-demo-2-web.mp4" controls width="360"></video>
+
 - [`prototype-demo-1.mp4`](prototype-demo-1.mp4)
 - [`prototype-demo-2.mp4`](prototype-demo-2.mp4)
 
